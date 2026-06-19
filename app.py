@@ -6,7 +6,7 @@ import streamlit as st
 st.set_page_config(
     page_title="專案開發紀錄 | AI 動態繪本生成器",
     page_icon="🚀",
-    layout="centered", # 使用置中排版，閱讀體驗最像簡報
+    layout="centered",
     initial_sidebar_state="collapsed"
 )
 
